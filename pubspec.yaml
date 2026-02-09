@@ -1,0 +1,39 @@
+name: kalkulatorbima
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_native_splash: ^2.4.2
+  math_expressions: ^2.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins/Poppins-Medium.ttf
+        - asset: assets/fonts/Poppins/Poppins-Bold.ttf
+
+flutter_native_splash:
+  android: true
+  ios: true
+  color: "#0B1120"
+  image: "assets/images/calculator_logo.png"
+
+  android_12:
+    image: "assets/images/calculator_logo.png"
+    color: "#0B1120"
+    icon_background_color: "#0B1120"
+    android_gravity: center
